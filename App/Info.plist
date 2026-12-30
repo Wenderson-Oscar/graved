@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CFBundleName</key><string>Graved</string>
+	<key>CFBundleDisplayName</key><string>Graved</string>
+	<key>CFBundleIdentifier</key><string>local.graved</string>
+	<key>CFBundleExecutable</key><string>Graved</string>
+	<key>CFBundleIconFile</key><string>Icone</string>
+	<key>CFBundlePackageType</key><string>APPL</string>
+	<key>CFBundleShortVersionString</key><string>1.0</string>
+	<key>CFBundleVersion</key><string>1</string>
+	<key>CFBundleDevelopmentRegion</key><string>en</string>
+	<key>CFBundleLocalizations</key><array><string>en</string></array>
+	<key>LSMinimumSystemVersion</key><string>15.0</string>
+	<key>LSApplicationCategoryType</key><string>public.app-category.utilities</string>
+	<key>LSUIElement</key><true/>
+	<key>NSHighResolutionCapable</key><true/>
+	<key>NSMicrophoneUsageDescription</key><string>Graved records, on its own, everything the microphone picks up while any app is using it, until you pause or quit Graved. If you turn on “Also Record Nearby Conversations”, it also records any voice near the Mac, with no app in use. Recordings stay only on this Mac.</string>
+</dict>
+</plist>

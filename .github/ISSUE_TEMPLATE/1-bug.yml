@@ -1,0 +1,29 @@
+name: Something is wrong
+description: A missing or cut recording, a crash, a text that doesn't match what the app does. Em português também vale.
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Don't attach recordings, yours or anyone else's. This page is public.**
+        **Não anexe gravações suas nem de outras pessoas. Esta página é pública.**
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened, and what did you expect?
+      description: Step by step, if you can.
+    validations:
+      required: true
+  - type: input
+    id: app
+    attributes:
+      label: Which app was using the microphone?
+      placeholder: Zoom, Google Meet in Chrome, none
+  - type: input
+    id: mac
+    attributes:
+      label: Your Mac
+      description: The chip and the macOS version. They are in the Apple menu, About This Mac.
+      placeholder: M2, macOS 26.1
+    validations:
+      required: true

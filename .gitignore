@@ -1,0 +1,17 @@
+# Build output
+.build/
+build/
+.swiftpm/
+
+# Local to each computer
+.DS_Store
+.claude/
+.vscode/
+
+# Nobody's audio goes into the repository
+*.m4a
+*.som
+*.wav
+*.aiff
+*.caf
+*.mp3
